@@ -1,0 +1,31 @@
+<Solution>
+  <Folder Name="/1-Presentation/">
+    <Project Path="1-Presentation/PhyrosClassroom.Content.Presentation.CommandApi.Tests/PhyrosClassroom.Content.Presentation.CommandApi.Tests.csproj" />
+    <Project Path="1-Presentation/PhyrosClassroom.Content.Presentation.CommandApi/PhyrosClassroom.Content.Presentation.CommandApi.csproj" />
+    <Project Path="1-Presentation/PhyrosClassroom.Content.Presentation.QueryApi.Tests/PhyrosClassroom.Content.Presentation.QueryApi.Tests.csproj" />
+    <Project Path="1-Presentation/PhyrosClassroom.Content.Presentation.QueryApi/PhyrosClassroom.Content.Presentation.QueryApi.csproj" />
+  </Folder>
+  <Folder Name="/2-Orchestration/">
+    <Project Path="2-Orchestration/PhyrosClassroom.Content.Orchestration.Default.Tests/PhyrosClassroom.Content.Orchestration.Default.Tests.csproj" />
+    <Project Path="2-Orchestration/PhyrosClassroom.Content.Orchestration.Default/PhyrosClassroom.Content.Orchestration.Default.csproj" />
+    <Project Path="2-Orchestration/PhyrosClassroom.Content.Orchestration/PhyrosClassroom.Content.Orchestration.csproj" />
+  </Folder>
+  <Folder Name="/3-Engines/">
+    <Project Path="3-Engines/PhyrosClassroom.Content.Engines.Default.Tests/PhyrosClassroom.Content.Engines.Default.Tests.csproj" />
+    <Project Path="3-Engines/PhyrosClassroom.Content.Engines.Default/PhyrosClassroom.Content.Engines.Default.csproj" />
+    <Project Path="3-Engines/PhyrosClassroom.Content.Engines/PhyrosClassroom.Content.Engines.csproj" />
+  </Folder>
+  <Folder Name="/4-Infrastructure/">
+    <Project Path="4-Infrastructure/PhyrosClassroom.Content.Infrastructure.Persistence.Default.Tests/PhyrosClassroom.Content.Infrastructure.Persistence.Default.Tests.csproj" />
+    <Project Path="4-Infrastructure/PhyrosClassroom.Content.Infrastructure.Persistence.Default/PhyrosClassroom.Content.Infrastructure.Persistence.Default.csproj" />
+    <Project Path="4-Infrastructure/PhyrosClassroom.Content.Infrastructure.Persistence/PhyrosClassroom.Content.Infrastructure.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/5-Models/">
+    <Project Path="5-Models/PhyrosClassroom.Content.Models.Tests/PhyrosClassroom.Content.Models.Tests.csproj" />
+    <Project Path="5-Models/PhyrosClassroom.Content.Models/PhyrosClassroom.Content.Models.csproj" />
+  </Folder>
+  <Project Path="PhyrosClassroom.Content.ApplicationCore/PhyrosClassroom.Content.ApplicationCore.csproj" />
+  <Project Path="PhyrosClassroom.Content.Composition/PhyrosClassroom.Content.Composition.csproj" />
+  <Project Path="PhyrosClassroom.Content.Host.CommandApi/PhyrosClassroom.Content.Host.CommandApi.csproj" />
+  <Project Path="PhyrosClassroom.Content.Host.QueryApi/PhyrosClassroom.Content.Host.QueryApi.csproj" />
+</Solution>

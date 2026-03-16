@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\1-Presentation\PhyrosClassroom.Content.Presentation.CommandApi\PhyrosClassroom.Content.Presentation.CommandApi.csproj" />
+    <ProjectReference Include="..\PhyrosClassroom.Content.Composition\PhyrosClassroom.Content.Composition.csproj" />
+  </ItemGroup>
+</Project>
