@@ -37,6 +37,23 @@ public static class QueryApiEndpointRouteBuilderExtensions
             return content is null ? Results.NotFound() : Results.Ok(content);
         });
 
+        group.MapGet("/pages", async (
+            IListSitePageContentUseCase useCase,
+            CancellationToken cancellationToken) =>
+        {
+            var pages = await useCase.ExecuteAsync(cancellationToken);
+            return Results.Ok(pages);
+        });
+
+        group.MapGet("/pages/{pageKey}", async (
+            string pageKey,
+            IGetSitePageContentByKeyUseCase useCase,
+            CancellationToken cancellationToken) =>
+        {
+            var page = await useCase.ExecuteAsync(pageKey, cancellationToken);
+            return page is null ? Results.NotFound() : Results.Ok(page);
+        });
+
         return endpoints;
     }
 }

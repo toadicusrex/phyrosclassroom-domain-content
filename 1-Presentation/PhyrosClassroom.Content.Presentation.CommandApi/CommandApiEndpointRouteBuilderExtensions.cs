@@ -101,8 +101,34 @@ public static class CommandApiEndpointRouteBuilderExtensions
             return Results.Ok(content);
         });
 
+        group.MapPut("/pages/{pageKey}", async (
+            string pageKey,
+            SaveSitePageContentInput input,
+            ISaveSitePageContentUseCase useCase,
+            CancellationToken cancellationToken) =>
+        {
+            var page = await useCase.ExecuteAsync(
+                new SaveSitePageContentRequest(
+                    pageKey,
+                    input.RoutePath,
+                    input.JsonPayload,
+                    input.Published,
+                    input.UpdatedByUserId),
+                cancellationToken);
+
+            return Results.Ok(page);
+        });
+
         return endpoints;
     }
+}
+
+public sealed class SaveSitePageContentInput
+{
+    public string RoutePath { get; set; } = "/";
+    public string JsonPayload { get; set; } = "{}";
+    public bool Published { get; set; } = true;
+    public string UpdatedByUserId { get; set; } = string.Empty;
 }
 
 public sealed class UpdateContentProfileInput

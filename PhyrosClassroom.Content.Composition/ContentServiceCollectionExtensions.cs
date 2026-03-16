@@ -21,6 +21,7 @@ public static class ContentServiceCollectionExtensions
         services.AddScoped<IGetContentByIdUseCase, GetContentByIdUseCase>();
         services.AddScoped<IGetContentAtPointInTimeUseCase, GetContentAtPointInTimeUseCase>();
         services.AddScoped<IGetContentEventHistoryUseCase, GetContentEventHistoryUseCase>();
+        services.AddScoped<ISaveSitePageContentUseCase, SaveSitePageContentUseCase>();
 
         return services;
     }
@@ -33,6 +34,8 @@ public static class ContentServiceCollectionExtensions
         services.AddScoped<IListContentUseCase, ListContentUseCase>();
         services.AddScoped<IGetContentReadModelByIdUseCase, GetContentReadModelByIdUseCase>();
         services.AddScoped<IGetContentReadModelBySubjectIdUseCase, GetContentReadModelBySubjectIdUseCase>();
+        services.AddScoped<IGetSitePageContentByKeyUseCase, GetSitePageContentByKeyUseCase>();
+        services.AddScoped<IListSitePageContentUseCase, ListSitePageContentUseCase>();
 
         return services;
     }
@@ -48,6 +51,7 @@ public static class ContentServiceCollectionExtensions
         services.AddSingleton<IContentEventStore, FileContentEventStore>();
         services.AddSingleton<IContentReadModelStore, FileContentReadModelStore>();
         services.AddSingleton<IContentHydratedModelCache, InMemoryContentHydratedModelCache>();
+        services.AddSingleton<ISitePageContentStore, FileSitePageContentStore>();
         services.AddSingleton<IContentCodeGenerator, ContentCodeGenerator>();
 
         return services;
