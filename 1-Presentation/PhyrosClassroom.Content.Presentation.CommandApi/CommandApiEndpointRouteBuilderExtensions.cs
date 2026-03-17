@@ -111,6 +111,8 @@ public static class CommandApiEndpointRouteBuilderExtensions
                 new SaveSitePageContentRequest(
                     pageKey,
                     input.RoutePath,
+                    input.Title,
+                    input.Summary,
                     input.JsonPayload,
                     input.Published,
                     input.UpdatedByUserId),
@@ -126,6 +128,8 @@ public static class CommandApiEndpointRouteBuilderExtensions
 public sealed class SaveSitePageContentInput
 {
     public string RoutePath { get; set; } = "/";
+    public string Title { get; set; } = string.Empty;
+    public string Summary { get; set; } = string.Empty;
     public string JsonPayload { get; set; } = "{}";
     public bool Published { get; set; } = true;
     public string UpdatedByUserId { get; set; } = string.Empty;

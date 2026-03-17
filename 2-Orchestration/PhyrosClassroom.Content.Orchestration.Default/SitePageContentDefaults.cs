@@ -14,6 +14,8 @@ internal static class SitePageContentDefaults
             "home" => new SitePageContentReadModel(
                 "home",
                 "/",
+                "Home",
+                "Public landing page for Liahona families.",
                 JsonSerializer.Serialize(new
                 {
                     eyebrow = "Liahona Preparatory Academy",
@@ -25,12 +27,18 @@ internal static class SitePageContentDefaults
                 }),
                 true,
                 DateTimeOffset.UtcNow,
+                "system",
+                DateTimeOffset.UtcNow,
                 "system"),
             _ => new SitePageContentReadModel(
                 normalizedKey,
                 $"/{normalizedKey}",
+                normalizedKey,
+                string.Empty,
                 "{}",
                 false,
+                null,
+                null,
                 DateTimeOffset.UtcNow,
                 "system"),
         };
