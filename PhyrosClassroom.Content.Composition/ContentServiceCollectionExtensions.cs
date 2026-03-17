@@ -36,6 +36,8 @@ public static class ContentServiceCollectionExtensions
         services.AddScoped<IGetContentReadModelBySubjectIdUseCase, GetContentReadModelBySubjectIdUseCase>();
         services.AddScoped<IGetSitePageContentByKeyUseCase, GetSitePageContentByKeyUseCase>();
         services.AddScoped<IListSitePageContentUseCase, ListSitePageContentUseCase>();
+        services.AddScoped<IListPublishedSitePageContentUseCase, ListPublishedSitePageContentUseCase>();
+        services.AddScoped<IListSitePageContentRevisionsUseCase, ListSitePageContentRevisionsUseCase>();
 
         return services;
     }
