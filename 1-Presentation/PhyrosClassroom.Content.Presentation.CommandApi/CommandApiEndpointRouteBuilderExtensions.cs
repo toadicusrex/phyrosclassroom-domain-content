@@ -123,6 +123,23 @@ public static class CommandApiEndpointRouteBuilderExtensions
             return Results.Ok(page);
         });
 
+        group.MapPost("/pages/{pageKey}/review", async (
+            string pageKey,
+            ReviewSitePageContentInput input,
+            IReviewSitePageContentUseCase useCase,
+            CancellationToken cancellationToken) =>
+        {
+            var page = await useCase.ExecuteAsync(
+                new ReviewSitePageContentRequest(
+                    pageKey,
+                    input.Decision,
+                    input.ReviewNotes,
+                    input.ReviewedByUserId),
+                cancellationToken);
+
+            return Results.Ok(page);
+        });
+
         return endpoints;
     }
 }
@@ -137,6 +154,13 @@ public sealed class SaveSitePageContentInput
     public bool RequiresReview { get; set; }
     public string? ReviewNotes { get; set; }
     public string UpdatedByUserId { get; set; } = string.Empty;
+}
+
+public sealed class ReviewSitePageContentInput
+{
+    public string Decision { get; set; } = "Approved";
+    public string? ReviewNotes { get; set; }
+    public string ReviewedByUserId { get; set; } = string.Empty;
 }
 
 public sealed class UpdateContentProfileInput

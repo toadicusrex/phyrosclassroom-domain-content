@@ -22,6 +22,7 @@ public static class ContentServiceCollectionExtensions
         services.AddScoped<IGetContentAtPointInTimeUseCase, GetContentAtPointInTimeUseCase>();
         services.AddScoped<IGetContentEventHistoryUseCase, GetContentEventHistoryUseCase>();
         services.AddScoped<ISaveSitePageContentUseCase, SaveSitePageContentUseCase>();
+        services.AddScoped<IReviewSitePageContentUseCase, ReviewSitePageContentUseCase>();
 
         return services;
     }
