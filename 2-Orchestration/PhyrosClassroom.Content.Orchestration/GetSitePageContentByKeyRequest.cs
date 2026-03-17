@@ -7,4 +7,6 @@ public sealed record SaveSitePageContentRequest(
     string Summary,
     string JsonPayload,
     bool Published,
+    bool RequiresReview,
+    string? ReviewNotes,
     string UpdatedByUserId);

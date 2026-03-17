@@ -53,6 +53,14 @@ public static class QueryApiEndpointRouteBuilderExtensions
             return Results.Ok(pages);
         });
 
+        group.MapGet("/pages/review-queue", async (
+            IListContentReviewQueueUseCase useCase,
+            CancellationToken cancellationToken) =>
+        {
+            var pages = await useCase.ExecuteAsync(cancellationToken);
+            return Results.Ok(pages);
+        });
+
         group.MapGet("/pages/{pageKey}", async (
             string pageKey,
             IGetSitePageContentByKeyUseCase useCase,

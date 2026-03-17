@@ -19,6 +19,8 @@ public sealed class SaveSitePageContentUseCase(ISitePageContentStore store) : IS
             request.Published,
             request.Published ? existing?.PublishedAtUtc ?? now : null,
             request.Published ? existing?.PublishedByUserId ?? normalizedUpdatedBy : null,
+            request.RequiresReview && !request.Published,
+            string.IsNullOrWhiteSpace(request.ReviewNotes) ? null : request.ReviewNotes.Trim(),
             now,
             normalizedUpdatedBy);
 

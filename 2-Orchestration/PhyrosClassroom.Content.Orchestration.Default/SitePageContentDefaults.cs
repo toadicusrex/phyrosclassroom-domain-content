@@ -28,6 +28,8 @@ internal static class SitePageContentDefaults
                 true,
                 DateTimeOffset.UtcNow,
                 "system",
+                false,
+                null,
                 DateTimeOffset.UtcNow,
                 "system"),
             _ => new SitePageContentReadModel(
@@ -39,6 +41,8 @@ internal static class SitePageContentDefaults
                 false,
                 null,
                 null,
+                true,
+                "Draft page created from defaults.",
                 DateTimeOffset.UtcNow,
                 "system"),
         };

@@ -103,6 +103,8 @@ public sealed class FileSitePageContentStore(IOptions<ContentStorageOptions> opt
                 normalizedPage.Published,
                 normalizedPage.PublishedAtUtc,
                 normalizedPage.PublishedByUserId,
+                normalizedPage.RequiresReview,
+                normalizedPage.ReviewNotes,
                 normalizedPage.UpdatedAtUtc,
                 normalizedPage.UpdatedByUserId));
             revisions[normalizedKey] = pageRevisions;

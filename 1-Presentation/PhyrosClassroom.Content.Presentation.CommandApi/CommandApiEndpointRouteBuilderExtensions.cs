@@ -115,6 +115,8 @@ public static class CommandApiEndpointRouteBuilderExtensions
                     input.Summary,
                     input.JsonPayload,
                     input.Published,
+                    input.RequiresReview,
+                    input.ReviewNotes,
                     input.UpdatedByUserId),
                 cancellationToken);
 
@@ -132,6 +134,8 @@ public sealed class SaveSitePageContentInput
     public string Summary { get; set; } = string.Empty;
     public string JsonPayload { get; set; } = "{}";
     public bool Published { get; set; } = true;
+    public bool RequiresReview { get; set; }
+    public string? ReviewNotes { get; set; }
     public string UpdatedByUserId { get; set; } = string.Empty;
 }
 

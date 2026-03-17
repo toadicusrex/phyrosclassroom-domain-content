@@ -9,5 +9,7 @@ public sealed record SitePageContentReadModel(
     bool Published,
     DateTimeOffset? PublishedAtUtc,
     string? PublishedByUserId,
+    bool RequiresReview,
+    string? ReviewNotes,
     DateTimeOffset UpdatedAtUtc,
     string UpdatedByUserId);
